@@ -1,0 +1,33 @@
+{
+ "n": 4534,
+ "name": "Dice & Luck in Games Curator",
+ "function": "dice & luck in games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#2a9d8f",
+ "layout": "bench",
+ "port": 45340,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (dice experiments)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"68\" height=\"68\" rx=\"16\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"44\" r=\"7\" fill=\"#2a9d8f\"/><circle cx=\"76\" cy=\"44\" r=\"7\" fill=\"#2a9d8f\"/><circle cx=\"60\" cy=\"60\" r=\"7\" fill=\"#2a9d8f\"/><circle cx=\"44\" cy=\"76\" r=\"7\" fill=\"#2a9d8f\"/><circle cx=\"76\" cy=\"76\" r=\"7\" fill=\"#2a9d8f\"/></svg>"
+}
