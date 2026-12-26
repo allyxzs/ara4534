@@ -1,0 +1,10 @@
+name: ara4534
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dice & Luck in Games Curator — dice & luck in games curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4534, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4534:
+    main: src/main.cr
